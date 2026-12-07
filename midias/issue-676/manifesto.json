@@ -7,7 +7,9 @@
       "arquivo": "a79e084612d63ad31e1c1d8206f4acaa2d7c78e2a36413b093c615f4a1dc495b.jpg",
       "mime": "image/jpeg",
       "bytes": 445470,
-      "sha256": "a79e084612d63ad31e1c1d8206f4acaa2d7c78e2a36413b093c615f4a1dc495b"
+      "sha256": "a79e084612d63ad31e1c1d8206f4acaa2d7c78e2a36413b093c615f4a1dc495b",
+      "url": "https://raw.githubusercontent.com/arthcarvalho-blip/bec-capturas-auditoria/b5f7de6c8f2341354ef09df8caa1a91c42cbcc4f/midias/issue-676/a79e084612d63ad31e1c1d8206f4acaa2d7c78e2a36413b093c615f4a1dc495b.jpg",
+      "mime_http": "image/jpeg"
     },
     {
       "variante": 694,
@@ -15,7 +17,9 @@
       "arquivo": "be04a678fbb62182bc728555686ea4707f6e0f6d9377538aebda4c2e0d32376b.mp4",
       "mime": "video/mp4",
       "bytes": 1027371,
-      "sha256": "be04a678fbb62182bc728555686ea4707f6e0f6d9377538aebda4c2e0d32376b"
+      "sha256": "be04a678fbb62182bc728555686ea4707f6e0f6d9377538aebda4c2e0d32376b",
+      "url": "https://raw.githubusercontent.com/arthcarvalho-blip/bec-capturas-auditoria/b5f7de6c8f2341354ef09df8caa1a91c42cbcc4f/midias/issue-676/be04a678fbb62182bc728555686ea4707f6e0f6d9377538aebda4c2e0d32376b.mp4",
+      "mime_http": "application/octet-stream"
     },
     {
       "variante": 1168,
@@ -23,7 +27,9 @@
       "arquivo": "bf6cc9ba8c107b9f449250938bdb1f40d9b49e112edc4a9ea064a6d0ff45b83e.jpg",
       "mime": "image/jpeg",
       "bytes": 538456,
-      "sha256": "bf6cc9ba8c107b9f449250938bdb1f40d9b49e112edc4a9ea064a6d0ff45b83e"
+      "sha256": "bf6cc9ba8c107b9f449250938bdb1f40d9b49e112edc4a9ea064a6d0ff45b83e",
+      "url": "https://raw.githubusercontent.com/arthcarvalho-blip/bec-capturas-auditoria/b5f7de6c8f2341354ef09df8caa1a91c42cbcc4f/midias/issue-676/bf6cc9ba8c107b9f449250938bdb1f40d9b49e112edc4a9ea064a6d0ff45b83e.jpg",
+      "mime_http": "image/jpeg"
     },
     {
       "variante": 1168,
@@ -31,7 +37,9 @@
       "arquivo": "ec67344b80556ffafd94c316e20afb47cd36de703cb4ceec256bf7a21576a4cf.mp4",
       "mime": "video/mp4",
       "bytes": 1182001,
-      "sha256": "ec67344b80556ffafd94c316e20afb47cd36de703cb4ceec256bf7a21576a4cf"
+      "sha256": "ec67344b80556ffafd94c316e20afb47cd36de703cb4ceec256bf7a21576a4cf",
+      "url": "https://raw.githubusercontent.com/arthcarvalho-blip/bec-capturas-auditoria/b5f7de6c8f2341354ef09df8caa1a91c42cbcc4f/midias/issue-676/ec67344b80556ffafd94c316e20afb47cd36de703cb4ceec256bf7a21576a4cf.mp4",
+      "mime_http": "application/octet-stream"
     }
   ]
 }
